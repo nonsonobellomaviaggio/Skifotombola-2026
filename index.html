@@ -539,7 +539,7 @@ function mark(n){
 }
 function draw(){
  if(busy||isOpen())return;const left=[];for(let n=1;n<=90;n++)if(!S.d.includes(n))left.push(n);if(!left.length)return;
- busy=true;ac();const n=left[Math.floor(Math.random()*left.length)];amw.classList.add("spin");$("bs").textContent="Mescolo il sacchetto…";$("bs2").textContent="";
+ busy=true;ac();const fr=S.rf?left.filter(x=>kind(x)==="free"):[];const pool=fr.length?fr:left;const n=pool[Math.floor(Math.random()*pool.length)];amw.classList.add("spin");$("bs").textContent="Mescolo il sacchetto…";$("bs2").textContent="";
  const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;let t=0;const steps=reduce?1:20;
  const step=()=>{amw.innerHTML=am(left[Math.floor(Math.random()*left.length)],"");tick();t++;
   if(t<steps)setTimeout(step,40+t*t*1.1);else{amw.classList.remove("spin");busy=false;mark(n)}};
