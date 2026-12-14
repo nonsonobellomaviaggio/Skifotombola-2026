@@ -211,8 +211,8 @@ header .ttlimg span{line-height:.8;font-family:Chewy,"Lilita One",sans-serif;fon
 .side{display:flex;flex-direction:column;gap:9px;min-height:0}
 .side h3{margin:0;font-size:34px;color:var(--g)}
 .prz{display:grid;gap:7px}
-.prz button{background:#fff;border:3px solid var(--cr2);color:var(--g);text-align:left;display:flex;justify-content:space-between;align-items:center;font-family:"Lilita One";font-size:28px;height:50px}
-.prz button span{font:800 18px Nunito;color:#6b766e}
+.prz button{background:#fff;border:3px solid var(--cr2);color:var(--g);text-align:left;display:flex;justify-content:space-between;align-items:center;font-family:"Lilita One";font-size:27px;height:50px;padding:0 14px 0 18px}
+.prz button span{font:800 16px Nunito;color:#6b766e;white-space:nowrap;margin-left:6px}
 .prz button.won{background:var(--gold);border-color:var(--gold)}
 .prz button.won span{color:var(--g)}
 .bag{margin-top:auto;background:#fff;color:var(--ink);border:4px solid var(--g);border-radius:20px;padding:8px 16px 10px}
@@ -327,7 +327,8 @@ const R={
 24:{i:["corriere"]},
 25:{t:"Il rito del tè",q:"Come si chiama il rito culinario cinese che abbina tazze di tè a piccole porzioni servite in cestini al vapore?",o:["Dim sum","Dumpling","I bau bau"],c:0},
 26:{i:["ruba"]},
-28:{t:"La capitale!",q:"Qual è la capitale del Canada?",o:["Settima","Ottawa","Montreal","Toronto"],c:1,a:"Ottawa. Toronto e Montreal sono solo le più grandi."},
+28:{t:"L'abbronzatura!",q:"Osservando il grado di abbronzatura, secondo voi chi è tornato più tardi da Raja Ampat tra Marco e Antonio? <svg viewBox=\"0 0 30 20\" style=\"height:.8em;vertical-align:-.05em;border-radius:3px;box-shadow:0 0 0 1px #0002\"><rect width=\"30\" height=\"10\" fill=\"#e70011\"/><rect y=\"10\" width=\"30\" height=\"10\" fill=\"#fff\"/></svg>🌴",a:"Decide il pubblico… ma l'abbronzatura non mente!"},
+66:{t:"La capitale!",q:"Qual è la capitale del Canada?",o:["Settima","Ottawa","Montreal","Toronto"],c:1,a:"Ottawa. Toronto e Montreal sono solo le più grandi."},
 31:{i:["ruba"]},
 33:{t:"Il Masai!",q:"Cosa vuol dire «pole pole» in swahili?",o:["Jela puoi fa'","No panic!","Ma sì, scialla / take it easy"],c:2},
 35:{t:"Il trasporto disagiato!",q:"Come si chiama il classico trasporto pubblico a Zanzibar?",o:["Lucio Lucio","Dalla dalla","Pole pole"],c:1},
@@ -434,7 +435,7 @@ const RES=[
 {q:"In quale paese si trova la città di Cusco?",o:["Bolivia","Perù","Ecuador"],c:1},
 {q:"Il croissant è tipico della colazione di quale paese?",o:["Francia","Germania","Inghilterra"],c:0}
 ];
-const PRZ=["Ambo","Terno","Quaterna","Cinquina","Tombola","Tombolino"];
+const PRZ=["Ambo","Terno","Quaterna","Cinquina","Skifotombola","Skifotombolino"];
 const RULES=[
 ["Corriere",IMP.corriere[1]],["Rubamazzo",IMP.ruba[1]],["Indovina lo skiforegalo",IMP.indovina[1]],["La sòla",IMP.sola[1]],
 ["Figo-Tombola","Su alcuni numeri c'è un gadget di AM: sono regali fighi, mica skiforegali!",1],
